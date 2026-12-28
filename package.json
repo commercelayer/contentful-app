@@ -16,7 +16,7 @@
     "make:version:force": "lerna version --no-private --force-publish",
     "dep:major": "pnpm dlx npm-check-updates --packageFile '**/package.json' -u",
     "dep:minor": "pnpm dlx npm-check-updates -t semver --packageFile '**/package.json' -u",
-    "lerna": "pnpm dlx lerna@10.0.1"
+    "lerna": "pnpm dlx --allow-build=nx lerna@10.0.1"
   },
   "devDependencies": {
     "husky": "^9.1.7",
