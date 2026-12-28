@@ -1,6 +1,6 @@
 {
   "name": "commercelayer",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "private": false,
   "dependencies": {
     "@commercelayer/js-auth": "^8.1.1",
